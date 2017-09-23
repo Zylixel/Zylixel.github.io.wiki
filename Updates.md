@@ -3,17 +3,51 @@
 
 # 09/06/2017 Update 2.02
     + Finished Ivory Wyvern and LOD
-+ Readme
-+ Nexus Themes
+    + Readme
+    + Nexus Themes
 
-* Keeper Animations now update faster
-* Fixed textures with out-of-place black pixels
-* LOD ST set now drops (not the prod one)
-* Invisible Objects showing up on minimap
-* Zylixel's Arena is now two words
-* Increased White drop rates in LOD
-* KeeperAppear and KeeperDisappear functions No longer go past their alt textures
-* Realm Setpieces (Herm, GShip) won't have objects in them anymore
+    * Keeper Animations now update faster
+    * Fixed textures with out-of-place black pixels
+    * LOD ST set now drops (not the prod one)
+    * Invisible Objects showing up on minimap
+    * Zylixel's Arena is now two words
+    * Increased White drop rates in LOD
+    * KeeperAppear and KeeperDisappear functions No longer go past their alt textures
+    * Realm Setpieces (Herm, GShip) won't have objects in them anymore
 
-- Old SWFs
-- Unused 'Keeper' Textures
+    - Old SWFs
+    - Unused 'Keeper' Textures
+
+# 09/07/2017 Update 2.021
+    + Keeper Appear/Disappear Entities
+
+    * Fixed Keeper XPMult
+    * Server won't throw NotImplementedException when loading FriendsList
+    * Pets now Heal up to 90 HP
+    * Ivory Wyvern is harder to skip stages
+    * Shatters now uses entitiesNotExistTranstion rather than entityNotExistsTransition2
+    * Github no longer pushes config files
+
+    - lofiObj8
+    - entityNotExistsTransition2
+    - entityNotExistsTransition4
+    - NexusLight Unused Variables
+    - Broken Commands
+
+# 09/07/2017 Update 2.03
+    + Sword of the Realm
+    + Helm of Unadulterated Evil
+    + Armor Of Gilgor
+    + Ring of the Gods
+    + Ability to remove the blue sidebar we all "love"
+    + Mscale
+    + Mystery Pet Stone
+    + News on character select screen
+
+    * Gilgor shoots a correct projectile
+    * Fixed Mad Lab Bubble Spamming Server
+    * Fixed Dying to the Unknown (Hypothetically)
+    * Updated Shatters Portal
+    * Fixed Legendary tag covering item name
+
+    - Remnants of Ranger Class
