@@ -1,7 +1,7 @@
-## 09/04/2017 Update 2.015
+### 09/04/2017 Update 2.015
     Start of recorded updates
 
-## 09/06/2017 Update 2.02
+### 09/06/2017 Update 2.02
     + Finished Ivory Wyvern and LOD
     + Readme
     + Nexus Themes
@@ -34,7 +34,7 @@
     - NexusLight Unused Variables
     - Broken Commands
 
-## 09/07/2017 Update 2.03
+### 09/07/2017 Update 2.03
     + Sword of the Realm
     + Helm of Unadulterated Evil
     + Armor Of Gilgor
@@ -51,3 +51,5 @@
     * Fixed Legendary tag covering item name
 
     - Remnants of Ranger Class
+
+[GitHub](https://github.com/))
