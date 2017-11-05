@@ -34,7 +34,7 @@
     - NexusLight Unused Variables
     - Broken Commands
 
-### 09/07/2017 Update 2.03
+### 09/09/2017 Update 2.03
     + Sword of the Realm
     + Helm of Unadulterated Evil
     + Armor Of Gilgor
@@ -52,4 +52,23 @@
 
     - Remnants of Ranger Class
 
-[GitHub](https://github.com/))
+### 09/10/2017 Update 2.031
+    + Twilight Archmage Pet Stone
+    + Bridge Sentinel Pet Stone
+    + Crystal Dagger of Evolution
+    + Stats Tab Shows HP (MP Soon)
+    + Item Leveling
+
+    * Added Descriptor that doesn't let pets paralyze
+    * Gilgor can no longer be paralyzed
+    * Forgotten King Pet Stone Skin
+
+    - Unused Option Stuff
+
+### 09/11/2017 Update 2.032
+    + Crystal Blade of Evolution
+    + Crystal Wand of Evolution
+
+    * Evolution Items have better tags
+    * Evolution Items now only level up if you are using them
+    * Evolution Items are more likely to level up and are now random
