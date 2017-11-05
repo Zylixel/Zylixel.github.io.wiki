@@ -72,3 +72,31 @@
     * Evolution Items have better tags
     * Evolution Items now only level up if you are using them
     * Evolution Items are more likely to level up and are now random
+
+### 09/16/2017 Update 2.04
+    + Players can now sell items on the market!
+    + Sprites for an upcoming dungeon
+
+    * Removed Swear filters
+    * Clients should auto-connect to the better server now
+    * Sword of Illumination now drops
+     * Increased UDL whites
+    * Players no longer disconnect after "No-clipping"
+
+    - Unused Pet Stones
+    - Unused commands
+
+### 09/18/2017 Update 2.05
+    + Prod Nexus Sprites and Objects (used for upcoming dungeon)
+    + Oryx now spawn an event every 5 minutes! (If players in realm)
+
+    * Player name colors now indicate mod/admin/owner
+    * Fixed some forest maze issues
+    * UDL is more UDL-like
+    * Spider Den is more Spider Den-like
+   * Nexus Greeter chats slower and has fewer messages
+   * Fixed connection error? (Needs confirmation)
+   * Added a more defined ranking system
+
+   - Bugs.txt (irrelevant)
+   - Some unneeded dungeon files
