@@ -20,4 +20,4 @@ The Untiered Shovels are as follow (in no particular order)
 * Shatters
 * Tainted
 
-![](https://imgur.com/a/RCs5M)
+![](https://i.imgur.com/Ui5N5rE.png)
