@@ -1,4 +1,4 @@
-1. # Treasure
+# Treasure
 
 ![](https://i.imgur.com/oRJPoJ9.png)
 
