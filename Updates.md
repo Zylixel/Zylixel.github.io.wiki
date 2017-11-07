@@ -94,9 +94,9 @@
     * Fixed some forest maze issues
     * UDL is more UDL-like
     * Spider Den is more Spider Den-like
-   * Nexus Greeter chats slower and has fewer messages
-   * Fixed connection error? (Needs confirmation)
-   * Added a more defined ranking system
+    * Nexus Greeter chats slower and has fewer messages
+    * Fixed connection error? (Needs confirmation)
+    * Added a more defined ranking system
 
-   - Bugs.txt (irrelevant)
-   - Some unneeded dungeon files
+    - Bugs.txt (irrelevant)
+    - Some unneeded dungeon files
