@@ -24,8 +24,8 @@ The Untiered Shovels are as follow (in no particular order)
 
 The Treasure themselves can be found in the realm
 * Common - Found on the beach
-* Uncommon  - Found in Godlands
-* Rare - Found at round 20 of the death arena (SOON)
+* Uncommon  - Found in Midlands
+* Rare - Found in Godlands
 * Legendary - Found at round 50 of the death arena (SOON)
 * Shatters - Found at the end of the Shatters
 * Tainted - Found at the end of the Other Side
